@@ -1,4 +1,4 @@
-﻿name: Reusable Security Check
+name: Reusable Security Check
 
 on:
   workflow_call:
